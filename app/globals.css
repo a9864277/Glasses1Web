@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-ink: #3E2C1C;
+  --brand-navy: #1F4A5C;
+  --brand-cream: #F7F1E3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--brand-ink);
+  background: var(--brand-cream);
+  font-family: var(--font-noto-serif-tc), "Noto Serif TC", serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .ink-circle {
+    background-image: radial-gradient(
+      circle at center,
+      transparent 55%,
+      rgba(138, 150, 134, 0.25) 55.5%,
+      rgba(138, 150, 134, 0.35) 60%,
+      transparent 63%
+    );
+  }
+
+  .paper-texture {
+    background-color: #F7F1E3;
+    background-image:
+      radial-gradient(rgba(62, 44, 28, 0.04) 1px, transparent 1px),
+      radial-gradient(rgba(62, 44, 28, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px, 48px 48px;
+    background-position: 0 0, 12px 12px;
+  }
+}
+
+section {
+  scroll-margin-top: 80px;
+}
